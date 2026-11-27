@@ -1,0 +1,12 @@
+path: ./processed_data/yolo_dataset
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: 1_dollar
+  1: 5_dollar
+  2: 10_dollar
+  3: 20_dollar
+  4: 50_dollar
+  5: 100_dollar

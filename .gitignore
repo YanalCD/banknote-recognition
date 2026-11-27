@@ -1,0 +1,7 @@
+banknote_cv/
+raw_data/
+processed_data/
+check_box.jpg
+__pycache__/
+*.pyc
+.DS_Store
